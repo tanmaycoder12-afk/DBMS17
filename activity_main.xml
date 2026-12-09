@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@color/purple_700"
+            android:padding="12dp"
+            android:text="@string/patient_registration_form"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- 1. Patient Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/name_last_first_middle"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Smith, John A."
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 2. Maiden Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/maiden"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_maiden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Johnson"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 3. Address -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/address"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 123 Main Street, Apt 4B"
+            android:inputType="textPostalAddress"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 4. City -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/city"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_city"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. New York"
+            android:inputType="textCapWords"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 5. State -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/state"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. NY"
+            android:inputType="textCapWords"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 6. Zip -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/zip"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_zip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 10001"
+            android:inputType="number"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 7. DOB -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/dob"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_dob"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="DD/MM/YYYY"
+            android:inputType="date"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 8. SSN -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ssn"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_ssn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="XXX-XX-XXXX"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 9. Phone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/phone_91"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+91 XXXXX XXXXX"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 10. Email -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/email_address"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="example@email.com"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 11. Occupation -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/occupation"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_occupation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Software Engineer"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 12. Employer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/employer"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_patient_employer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Acme Corp"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 13. Spouse Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/spouse_last_first_middle"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_spouse_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Smith, Jane M."
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 14. Spouse Maiden -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/spouse_maiden"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_spouse_maiden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Williams"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 15. Emergency Contact -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/emergency_contact"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_emergency_contact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contact Person Full Name"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 16. Relationship -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/relationship"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_emergency_relationship"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Brother, Parent, Friend"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 17. Emergency Contact Phone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/emergency_contact_phone"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_emergency_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+91 XXXXX XXXXX"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- Minor Exception Note -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="4dp"
+            android:background="#FFF3CD"
+            android:padding="8dp"
+            android:text="@string/exception"
+            android:textColor="#856404"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+
+        <!-- 18. Parent / Legal Guardian Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/parent_legal_guardian_name"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_parent_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Parent or Guardian Name"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 19. Parent Phone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/parent_phone"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_parent_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+91 XXXXX XXXXX"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+
+        <!-- Section 2: Insurance Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:background="@color/purple_700"
+            android:padding="10dp"
+            android:text="@string/insuarance_information"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 20. Insurance Company -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/insuarance_company"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_insurance_company"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Insurance Company Name"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 21. ID# -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/id"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_insurance_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Policy or Member ID"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 22. Plan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/plan"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_insurance_plan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Plan Name / Type"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 23. Group -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/group"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_insurance_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Group Number"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 24. Policy Holder Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/policy_holder_s_name"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_policy_holder_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Policy Holder Full Name"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 25. Policy Holder DOB -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/policy_holder_s_dob"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_policy_holder_dob"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="DD/MM/YYYY"
+            android:inputType="date"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 26. Policy Holder Employer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/policy_holder_s_employer"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_policy_holder_employer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Employer Name"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 27. Relationship to Patient -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/relationship_to_patient"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_relationship_to_patient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Self, Spouse, Parent"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 28. Primary Care Physician -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/primary_care_physician"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_pcp_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dr. Doctor Name"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 29. PCP Phone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/pcp_phone"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_pcp_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+91 XXXXX XXXXX"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 30. Preferred Pharmacy -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/preffered_pharmacy"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_pharmacy_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pharmacy Name &amp; Location"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 31. Pharmacy Phone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/pharmacy_phone"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_pharmacy_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+91 XXXXX XXXXX"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+
+        <!-- Section 3: Medical History -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:background="@color/purple_700"
+            android:padding="10dp"
+            android:text="@string/medical_history"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 32. Reason for Visit -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/reason_for_visit"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_reason_for_visit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:hint="Describe the primary reason for today's visit"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 33. Current or Past Medical Problems -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/please_list_any_current_or_past_medical_problems_and_approximate_date"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_medical_problems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:hint="List medical conditions and dates..."
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 34. Current Medications -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/please_list_all_current_medications_dosage_and_duration"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_medications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:hint="List medications, dosage, and duration..."
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- 35. Allergies -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/please_list_any_allergies_to_medication"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/et_allergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:hint="List any known allergies..."
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:textSize="14sp"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp"
+            android:backgroundTint="@color/purple_700"
+            android:padding="12dp"
+            android:text="@string/submit"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
